@@ -1,0 +1,8 @@
+{
+  "name": "Prompthubs - Space Themed AI Marketplace",
+  "description": "A modern, iOS-inspired AI prompt marketplace with a deep space aesthetic. Discover, rate, and share the best AI prompts across various industries.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
