@@ -21,6 +21,8 @@ Prompthubs is a premium, space-themed AI prompt marketplace prototype. Designed 
 
 ---
 
+<img width="1913" height="894" alt="Image" src="https://github.com/user-attachments/assets/9bdf6062-1717-4ec8-a8c4-3e4166981390" />
+
 ## 🛠️ Tech Stack
 
 -   **React 19**: Component-based UI architecture.
@@ -42,6 +44,8 @@ Prompthubs is a premium, space-themed AI prompt marketplace prototype. Designed 
 
 ---
 
+<img width="1912" height="890" alt="Image" src="https://github.com/user-attachments/assets/aa9e55e9-8925-4e2c-9024-c6b00e0ea41d" />
+
 ## 🚀 Getting Started
 
 1.  **Clone the repository**.
@@ -57,6 +61,8 @@ Prompthubs is a premium, space-themed AI prompt marketplace prototype. Designed 
     ```
 
 ---
+
+<img width="1903" height="890" alt="Image" src="https://github.com/user-attachments/assets/70621fa0-fbda-4abb-b6ef-f60989b8c993" />
 
 ## 📜 Disclaimer
 
