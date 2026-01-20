@@ -1,3 +1,5 @@
+<img width="1910" height="893" alt="Image" src="https://github.com/user-attachments/assets/fecc7d9a-b122-4fb4-b4e6-3cbc209fd5bd" />
+
 # 🚀 Prompthubs - AI Prompt Universe
 
 Prompthubs is a premium, space-themed AI prompt marketplace prototype. Designed with a sleek, iOS-inspired aesthetic, it serves as a central nexus for discovering, optimizing, and sharing high-performance AI protocols (prompts) across various industries.
